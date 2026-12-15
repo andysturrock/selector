@@ -9,7 +9,7 @@
     "@aws-sdk/client-secrets-manager": "^3.1189.0",
     "@slack/web-api": "^8.7.0",
     "@tsconfig/node22": "^22.0.8",
-    "@types/aws-lambda": "^8.10.164",
+    "@types/aws-lambda": "^8.10.165",
     "eslint-plugin-node": "^11.1.0",
     "ts-node-dev": "^2.0.0"
   },
